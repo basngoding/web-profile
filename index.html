@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Curriculum Vitae - Profile</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="cek.js" defer></script>
+  <!-- Anime.js CDN & Custom Animation Script -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.2/anime.min.js" defer></script>
+  <script src="animation.js" defer></script>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div class="cv-container">
+
+    <!-- Top Action Bar (hidden when printing) -->
+    <div class="action-bar no-print">
+      <button class="btn btn-primary" onclick="window.print()">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="6 9 6 2 18 2 18 9"></polyline>
+          <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+          <rect x="6" y="14" width="12" height="8"></rect>
+        </svg>
+        Print / Save as PDF
+      </button>
+    </div>
+
+    <!-- Header / Profile Section -->
+    <header class="profile-header">
+      <div class="header-decor" aria-hidden="true">
+        <span class="floating-orb orb-1"></span>
+        <span class="floating-orb orb-2"></span>
+        <span class="floating-orb orb-3"></span>
+      </div>
+      <div class="profile-avatar">
+        <!-- Initials Avatar or replace with an <img> tag -->
+        <span class="avatar-text">JD</span>
+      </div>
+      <div class="profile-intro">
+        <h1 class="name">John Doe</h1>
+        <p class="role">Full Stack Web Developer</p>
+        <p class="tagline">Passionate about building fast, accessible, and user-centric web applications.</p>
+
+        <!-- Dynamic Animated Stats Counter Row -->
+        <div class="stats-counter-row">
+          <div class="stat-box">
+            <div class="stat-value"><span class="stat-number" data-target="3">0</span><span class="stat-suffix">+</span>
+            </div>
+            <span class="stat-label">Years Exp</span>
+          </div>
+          <div class="stat-box">
+            <div class="stat-value"><span class="stat-number" data-target="28">0</span><span
+                class="stat-suffix">+</span></div>
+            <span class="stat-label">Projects</span>
+          </div>
+          <div class="stat-box">
+            <div class="stat-value"><span class="stat-number" data-target="15">0</span><span
+                class="stat-suffix">+</span></div>
+            <span class="stat-label">Clients</span>
+          </div>
+          <div class="stat-box">
+            <div class="stat-value"><span class="stat-number" data-target="100">0</span><span
+                class="stat-suffix">%</span></div>
+            <span class="stat-label">Satisfaction</span>
+          </div>
+        </div>
+
+        <div class="contact-info">
+          <span class="contact-item">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+            <a href="mailto:johndoe@example.com">johndoe@example.com</a>
+          </span>
+          <span class="contact-item">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+              </path>
+            </svg>
+            +62 812-3456-7890
+          </span>
+          <span class="contact-item">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            Jakarta, Indonesia
+          </span>
+          <span class="contact-item">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+              <rect x="2" y="9" width="4" height="12"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+            <a href="https://linkedin.com" target="_blank" rel="noreferrer">linkedin.com/in/johndoe</a>
+          </span>
+          <span class="contact-item">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path
+                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+              </path>
+            </svg>
+            <a href="https://github.com" target="_blank" rel="noreferrer">github.com/johndoe</a>
+          </span>
+        </div>
+      </div>
+    </header>
+
+    <div class="cv-layout">
+
+      <!-- Main Content Column -->
+      <main class="main-content">
+
+        <!-- Summary Section -->
+        <section class="section">
+          <h2 class="section-title">
+            <span class="icon">👤</span> About Me
+          </h2>
+          <p class="summary-text">
+            Results-driven Full Stack Developer with 10000 years of experience in designing, building, and maintaining
+            modern web applications. Proven track record in developing scalable backends and intuitive responsive
+            frontends. Eager to solve complex problems and collaborate with cross-functional teams to deliver impactful
+            digital products.
+          </p>
+        </section>
+
+        <!-- Experience Section -->
+        <section class="section">
+          <h2 class="section-title">
+            <span class="icon">💼</span> Pengalaman Kerja
+          </h2>
+
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="item-title">Senior Web Developer</h3>
+                  <p class="company">Tech Innovators Inc.</p>
+                </div>
+                <span class="date-badge">2023 - Present</span>
+              </div>
+              <ul class="bullet-list">
+                <li>Led frontend architecture migration to modern components, increasing page load speed by 35%.</li>
+                <li>Collaborated with UX designers and backend engineers to launch 5+ client-facing dashboards.</li>
+                <li>Mentored junior developers in writing clean, modular CSS and semantic HTML standards.</li>
+              </ul>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="item-title">Junior Web Developer</h3>
+                  <p class="company">Creative Solutions Studio</p>
+                </div>
+                <span class="date-badge">2021 - 2023</span>
+              </div>
+              <ul class="bullet-list">
+                <li>Developed and maintained responsive websites for over 15 small-to-medium business clients.</li>
+                <li>Integrated REST APIs with third-party payment gateways and CRM systems.</li>
+                <li>Ensured cross-browser compatibility and mobile responsiveness across all viewports.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="section">
+          <h2 class="section-title">
+            <span class="icon">🚀</span> Featured Projects
+          </h2>
+          <div class="projects-grid">
+            <div class="project-card">
+              <h3 class="project-name">E-Commerce Web Portal</h3>
+              <p class="project-desc">A full-featured responsive storefront with cart, checkout, and inventory
+                management.</p>
+              <div class="tag-list">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">PHP</span>
+              </div>
+            </div>
+
+            <div class="project-card">
+              <h3 class="project-name">Task & Workflow Manager</h3>
+              <p class="project-desc">Kanban-style task tracker featuring drag-and-drop boards and team analytics.</p>
+              <div class="tag-list">
+                <span class="tag">HTML/CSS</span>
+                <span class="tag">REST API</span>
+                <span class="tag">MySQL</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+      </main>
+
+      <!-- Sidebar Column -->
+      <aside class="sidebar">
+
+        <!-- Technical Skills Section -->
+        <section class="section">
+          <h2 class="section-title">
+            <span class="icon">⚡</span> Skills
+          </h2>
+
+          <!-- Animated Skill Meters -->
+          <div class="skill-meter-group">
+            <div class="skill-meter">
+              <div class="skill-meter-header">
+                <span class="skill-meter-name">Frontend (HTML / CSS / JS)</span>
+                <span class="skill-percent">92%</span>
+              </div>
+              <div class="meter-bar-track">
+                <div class="meter-bar-fill" data-progress="92%"></div>
+              </div>
+            </div>
+            <div class="skill-meter">
+              <div class="skill-meter-header">
+                <span class="skill-meter-name">Backend (PHP / Node / MySQL)</span>
+                <span class="skill-percent">86%</span>
+              </div>
+              <div class="meter-bar-track">
+                <div class="meter-bar-fill" data-progress="86%"></div>
+              </div>
+            </div>
+            <div class="skill-meter">
+              <div class="skill-meter-header">
+                <span class="skill-meter-name">UI / Responsive Layouts</span>
+                <span class="skill-percent">90%</span>
+              </div>
+              <div class="meter-bar-track">
+                <div class="meter-bar-fill" data-progress="90%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h4 class="skill-category">Frontend</h4>
+            <div class="skill-tags">
+              <span class="skill-pill">HTML5</span>
+              <span class="skill-pill">CSS3 / Flexbox / Grid</span>
+              <span class="skill-pill">JavaScript (ES6+)</span>
+              <span class="skill-pill">Responsive Design</span>
+              <span class="skill-pill">Tailwind CSS</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h4 class="skill-category">Backend & Database</h4>
+            <div class="skill-tags">
+              <span class="skill-pill">PHP</span>
+              <span class="skill-pill">Node.js</span>
+              <span class="skill-pill">MySQL</span>
+              <span class="skill-pill">RESTful APIs</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h4 class="skill-category">Tools & Workflow</h4>
+            <div class="skill-tags">
+              <span class="skill-pill">Git & GitHub</span>
+              <span class="skill-pill">VS Code</span>
+              <span class="skill-pill">XAMPP / Apache</span>
+              <span class="skill-pill">Figma</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Education Section -->
+        <section class="section">
+          <h2 class="section-title">
+            <span class="icon">🎓</span> Education
+          </h2>
+          <div class="edu-item">
+            <h3 class="edu-degree">B.Sc. in Computer Science</h3>
+            <p class="edu-school">University of Technology</p>
+            <span class="edu-date">2017 - 2021</span>
+            <p class="edu-detail">GPA: 3.8 / 4.0 &bull; Honors Graduate</p>
+          </div>
+        </section>
+
+        <!-- Languages Section -->
+        <section class="section">
+          <h2 class="section-title">
+            <span class="icon">🌐</span> Languages
+          </h2>
+          <ul class="language-list">
+            <li>
+              <span>Indonesian</span>
+              <span class="lang-level">Native</span>
+            </li>
+            <li>
+              <span>English</span>
+              <span class="lang-level">Professional Working</span>
+            </li>
+          </ul>
+        </section>
+
+      </aside>
+    </div>
+
+    <!-- Footer -->
+    <footer class="cv-footer">
+      <p>&copy; 2026 John Doe &bull; Curriculum Vitae &bull; Built with HTML & CSS</p>
+    </footer>
+
+  </div>
+</body>
+
+</html>
